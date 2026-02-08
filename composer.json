@@ -1,0 +1,14 @@
+{
+  "name": "spk/beasiswa-cerdas-humanis",
+  "type": "project",
+  "require": {
+    "php": "^8.2",
+    "laravel/framework": "^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/",
+      "Database\\Seeders\\": "database/seeders/"
+    }
+  }
+}
